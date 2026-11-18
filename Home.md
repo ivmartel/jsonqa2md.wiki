@@ -8,7 +8,7 @@ These are the steps needed to create a release.
 ### :construction: Prepare Main branch
 1. checkout `main`: `git checkout main`
 1. update: `git pull`
-1. update the version number to '#.#.#' in `package.json` and `jsdoc.conf.json`
+1. update the version number to '#.#.#' in `package.json`
 1. commit: `git commit -a -m 'Release v#.#.#'`
 1. push: `git push origin main`
 
@@ -17,6 +17,6 @@ These are the steps needed to create a release.
 (this will trigger the CI and create the stable build on the `gh-pages` branch
 
 ### :construction: Post steps
-1. update the version number to '#.#.#-beta.0' in `package.json` and `jsdoc.conf.json`
+1. update the version number to '#.#.#-beta.0' in `package.json`
 1. commit: `git commit -a -m 'Bump version to v#.#.#-beta.0'`
 1. push: `git push origin main`
